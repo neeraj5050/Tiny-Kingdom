@@ -77,6 +77,10 @@ namespace TinyKingdom.Core
         public static void QuestCompleted(string id) => OnQuestCompleted?.Invoke(id);
         public static void QuestProgressUpdated(string id, int obj, int progress) => OnQuestProgressUpdated?.Invoke(id, obj, progress);
 
+        // === Random Event Events ===
+        public static event Action<string> OnRandomEventTriggered;
+        public static void RandomEventTriggered(string eventId) => OnRandomEventTriggered?.Invoke(eventId);
+
         // === Weather Events ===
         public static event Action<string, string> OnWeatherChanged;
         public static void WeatherChanged(string prev, string next) => OnWeatherChanged?.Invoke(prev, next);

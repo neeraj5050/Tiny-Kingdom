@@ -1,4 +1,10 @@
-# Unity Generated Files
+# ============================================================
+# Tiny Kingdom — Unity .gitignore (comprehensive)
+# ============================================================
+
+# ========================
+# Unity Generated Folders
+# ========================
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/
@@ -6,57 +12,153 @@
 /[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
-
-# MemoryCaptures
 /[Mm]emoryCaptures/
-
-# Recordings
 /[Rr]ecordings/
+/[Aa]sset[Ss]tore[Tt]ools*/
 
-# Asset Bundles
-/*.csproj
-/*.unityproj
-/*.sln
+# ========================
+# Duplicate / Junk Unity Projects
+# (Auto-created by Unity Hub sometimes)
+# ========================
+/My project/
+/My project.meta
+/New Unity Project/
+/New Unity Project.meta
+
+# ========================
+# IDE / Code Editor Files
+# ========================
+
+# Visual Studio
+.vs/
+*.csproj
+*.unityproj
+*.sln
 *.suo
-*.tmp
 *.user
 *.userprefs
 *.pidb
 *.booproj
-*.svd
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# VS Code
+*.code-workspace
+.vscode/
+
+# ========================
+# Compiled / Debug Files
+# ========================
+*.dll
+*.exe
 *.pdb
 *.mdb
 *.opendb
 *.VC.db
-
-# Unity3D generated meta files
+*.svd
+*.tmp
 *.pidb.meta
 *.pdb.meta
 *.mdb.meta
 
-# Unity3D generated file on crash reports
-sysinfo.txt
+# Mono
+*.mono
 
-# Builds
+# ========================
+# Build Outputs
+# ========================
 *.apk
 *.aab
+*.ipa
 *.unitypackage
 *.app
+*.x86
+*.x86_64
 
-# Crashlytics
+# ========================
+# Unity Crash Reports
+# ========================
+sysinfo.txt
 crashlytics-build.properties
 
-# Packed Addressables
+# ========================
+# Addressables / Bundles
+# ========================
 /[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
 
-# TextMeshPro
+# ========================
+# TextMeshPro (auto-imported)
+# ========================
 [Aa]ssets/TextMesh*Pro/
 
-# OS files
-.DS_Store
-Thumbs.db
+# ========================
+# NuGet (if using NuGetForUnity)
+# ========================
+/[Aa]ssets/[Pp]ackages/
+/[Aa]ssets/[Pp]ackages.meta
 
-# IDE
-.idea/
-.vs/
-*.code-workspace
+# ========================
+# Plastic SCM (Unity VCS)
+# ========================
+ignore.conf
+*.private.0
+*.private
+
+# ========================
+# OS Generated Files
+# ========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.directory
+
+# ========================
+# Miscellaneous
+# ========================
+
+# npm (package-lock from Node tools)
+node_modules/
+package-lock.json
+
+# Annotation tool
+/[Aa]ssets/[Pp]lugins/[Ee]ditor/[Jj]etBrains*
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# GPU Profiler
+*.Gprofng
+
+# Gradle (Android build)
+.gradle/
+local.properties
+*.hprof
+
+# Keys & Secrets (NEVER commit these)
+*.keystore
+*.jks
+*.key
+*.p12
+*.pem
+!*.meta

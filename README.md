@@ -3,13 +3,13 @@
 > Build a tiny village into a legendary kingdom, survive nightly monster invasions, recruit heroes, research technology, and ultimately defeat the Dark King.
 
 ## Tech Stack
-- **Engine:** Unity 2022 LTS (2D)
+- **Engine:** Unity 6 LTS (2D)
 - **Language:** C#
 - **Platform:** Android
 - **Packages:** DOTween, TextMeshPro, Newtonsoft.Json, Firebase
 
 ## Getting Started
-1. Open this project in Unity 2022 LTS
+1. Open this project in Unity 6 (6000.3.x)
 2. Install required packages via Package Manager
 3. Open `Assets/Scenes/Game.unity`
 4. Press Play
